@@ -48,7 +48,6 @@ I am interested in building reliable web systems and exploring how AI can make s
 - Dec 15, 2026: pushed 1 commit to [SkillSpan/SkillSpan-Backend-API](https://github.com/SkillSpan/SkillSpan-Backend-API).
 - Nov 28, 2026: pushed 1 commit to [SkillSpan/SkillSpan-Backend-API](https://github.com/SkillSpan/SkillSpan-Backend-API).
 - Nov 27, 2026: pushed 1 commit to [SkillSpan/SkillSpan-Backend-API](https://github.com/SkillSpan/SkillSpan-Backend-API).
-- Nov 26, 2026: pushed 1 commit to [SkillSpan/Front-end](https://github.com/SkillSpan/Front-end).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
